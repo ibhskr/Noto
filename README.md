@@ -48,11 +48,15 @@ Add screenshots after capturing the application.
     <img src="screenshots/img5.jpeg" width="200" />
 </p>
 
+## Download 📥
+
 <p align="center">
   <a href="https://github.com/ibhskr/noto/releases/latest">
     <img src="https://img.shields.io/badge/Download-Noto%20for%20Android-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Noto APK" />
   </a>
 </p>
+
+# for developer 🧑‍💻👨‍💻👩‍💻
 
 ## 🚀 Getting Started
 
