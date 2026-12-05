@@ -1,10 +1,11 @@
 {
   "expo": {
-    "name": "reactNote",
-    "slug": "reactNote",
-    "version": "1.0.0",
+    "name": "Noto",
+    "slug": "Noto",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
+
     "scheme": "reactnote",
     "userInterfaceStyle": "automatic",
     "ios": {
@@ -12,12 +13,12 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#5040e0"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "package": "com.bhskr2000.reactNote"
     },
     "web": {
       "output": "server",
@@ -28,11 +29,14 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "image": "./assets/images/splash.png",
+
+          "resizeMode": "contain",
+          "backgroundColor": "#5040e0",
+          "imageWidth": 449
         }
-      ]
+      ],
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
