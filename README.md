@@ -1,56 +1,182 @@
-# Welcome to your Expo app 👋
+# Noto
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+### Your thoughts, beautifully organized.
 
-## Get started
+Noto is a minimal, aesthetic note-taking application designed to make capturing ideas and managing everyday tasks simple and enjoyable.
 
-1. Install dependencies
+Inspired by modern Liquid Glass design, Noto combines a clean interface, customizable appearance, and local-first data storage in one lightweight mobile experience.
 
-   ```bash
-   npm install
-   ```
+## ✨ Features
 
-2. Start the app
+- **Notes Management** — Create, view, edit, and organize notes.
+- **Built-in Tasks** — Add individual tasks and checklists inside your notes.
+- **Task Management** — Keep track of your tasks in a dedicated section.
+- **Pinned Notes** — Keep important notes easily accessible.
+- **Customizable Themes** — Choose between light, dark, and system appearance.
+- **Accent Colors** — Personalize the app with primary and secondary colors.
+- **Offline Storage** — Store notes and tasks locally using SQLite.
+- **Minimal Interface** — Enjoy a clean, modern interface inspired by Liquid Glass aesthetics.
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Tech Stack
 
-In the output, you'll find options to open the app in a
+| Technology                   | Purpose                        |
+| ---------------------------- | ------------------------------ |
+| React Native                 | Mobile application development |
+| Expo                         | Development and build tooling  |
+| Expo Router                  | File-based navigation          |
+| TypeScript                   | Type-safe development          |
+| Expo SQLite                  | Local database and persistence |
+| React Native Reanimated      | UI animations                  |
+| React Native Gesture Handler | Gesture interactions           |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 Screenshots
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Screenshots and application previews will be added here.
 
-## Get a fresh project
+<!-- Add screenshots after capturing the application.
 
-When you're ready, run:
+![Noto Home Screen](screenshots/home.png)
+![Noto Note Editor](screenshots/note-editor.png)
+![Noto Settings](screenshots/settings.png)
+
+-->
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js (LTS recommended)
+- npm
+- Android Studio (for Android development)
+- Expo development environment
+
+### 1. Clone the repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/YOUR_USERNAME/noto.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### 2. Navigate to the project
 
-### Other setup steps
+```bash
+cd noto
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Install dependencies
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. Start the development server
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+### 5. Run on Android
 
-Join our community of developers creating universal apps.
+For a native Android development build:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npx expo run:android
+```
+
+**Note:** If you add or change native dependencies, rebuild the development application before testing those changes.
+
+## 🗂️ Project Structure
+
+```text
+noto/
+├── src/
+│   ├── app/
+│   │   ├── _layout.tsx
+│   │   ├── index.tsx
+│   │   ├── tasks.tsx
+│   │   ├── pinned.tsx
+│   │   ├── settings.tsx
+│   │   └── note/
+│   │       └── [id].tsx
+│   ├── components/
+│   ├── db/
+│   └── theme/
+├── assets/
+├── app.json
+├── package.json
+└── tsconfig.json
+```
+
+_The structure above is illustrative; adjust it to match the actual repository._
+
+## 💾 Data Storage
+
+Noto uses SQLite for local persistence.
+
+Notes, associated tasks, and application preferences are stored locally on the device.
+
+The application is designed around an offline-first experience. Cloud synchronization and account-based storage are not currently advertised features.
+
+## 🎨 Design Philosophy
+
+Noto focuses on three principles:
+
+- **Simplicity:** Keep the interface clean and distraction-free.
+- **Personalization:** Let users customize their visual experience.
+- **Privacy-minded storage:** Keep everyday notes available locally without requiring an online account.
+
+## 🛣️ Roadmap
+
+- [ ] Improve note organization and search.
+- [ ] Add additional note customization options.
+- [ ] Improve animations and transitions.
+- [ ] Add export and import functionality.
+- [ ] Add backup and restore functionality.
+- [ ] Refine accessibility and responsive layouts.
+- [ ] Publish production-ready Android builds.
+
+## 🤝 Contributing
+
+Contributions, ideas, bug reports, and feature suggestions are welcome.
+
+1. Fork this repository.
+2. Create a feature branch.
+3. Make your changes.
+4. Submit a pull request with a clear explanation.
+
+For major changes, open an issue first to discuss the proposed improvement.
+
+## 🐛 Bug Reports
+
+Found a bug or have an idea?
+
+Open a GitHub issue with:
+
+- A clear description of the problem.
+- Steps to reproduce it.
+- Expected and actual behavior.
+- Screenshots or error logs, if applicable.
+
+## 📄 License
+
+This project is intended to be open source. A license will be added to the repository.
+
+## 👨‍💻 Author
+
+**Bhaskar Roy**
+
+Computer Science & Engineering
+
+- GitHub: [@ibhskr](https://github.com/ibhskr)
+- Website: [ibhskr.github.io](https://ibhskr.github.io)
+
+---
+
+<p align="center">
+  Made with ❤️ and a passion for building useful software.
+</p>
+
+<p align="center">
+  <b>Noto — Capture your thoughts. Organize your life.</b>
+</p>
