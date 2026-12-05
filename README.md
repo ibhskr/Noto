@@ -35,11 +35,18 @@ Screenshots and application previews will be added here.
 
 Add screenshots after capturing the application.
 
-![Noto Home Screen](screenshots/img1.jpeg)
+<!-- ![Noto Home Screen](screenshots/img1.jpeg)
 ![Noto Drawer](screenshots/img2.jpeg)
 ![Noto Note Editor](screenshots/img3.jpeg)
 ![Noto Settings](screenshots/img4.jpeg)
-![Noto Settings](screenshots/img5.jpeg)
+![Noto Settings](screenshots/img5.jpeg) -->
+<p align="center">
+  <img src="screenshots/img1.jpeg" width="200" />
+  <img src="screenshots/img2.jpeg" width="200" />
+    <img src="screenshots/img3.jpeg" width="200" />
+    <img src="screenshots/img4.jpeg" width="200" />
+    <img src="screenshots/img5.jpeg" width="200" />
+</p>
 
 ## 🚀 Getting Started
 
