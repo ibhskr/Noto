@@ -48,7 +48,7 @@ Add screenshots after capturing the application.
     <img src="screenshots/img5.jpeg" width="200" />
 </p>
 
-## Download 📥
+## 📥 Download
 
 <p align="center">
   <a href="https://github.com/ibhskr/noto/releases/latest">
@@ -56,7 +56,7 @@ Add screenshots after capturing the application.
   </a>
 </p>
 
-# for developer 🧑‍💻👨‍💻👩‍💻
+# 🧑‍💻👨‍💻👩‍💻 Developer Guide
 
 ## 🚀 Getting Started
 
