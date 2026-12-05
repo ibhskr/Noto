@@ -33,13 +33,13 @@ Inspired by modern Liquid Glass design, Noto combines a clean interface, customi
 
 Screenshots and application previews will be added here.
 
-<!-- Add screenshots after capturing the application.
+Add screenshots after capturing the application.
 
-![Noto Home Screen](screenshots/home.png)
-![Noto Note Editor](screenshots/note-editor.png)
-![Noto Settings](screenshots/settings.png)
-
--->
+![Noto Home Screen](screenshots/img1.jpeg)
+![Noto Drawer](screenshots/img2.jpeg)
+![Noto Note Editor](screenshots/img3.jpeg)
+![Noto Settings](screenshots/img4.jpeg)
+![Noto Settings](screenshots/img5.jpeg)
 
 ## 🚀 Getting Started
 
