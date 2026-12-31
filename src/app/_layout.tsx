@@ -6,6 +6,7 @@ import { SQLiteProvider } from "expo-sqlite";
 import { Pressable, View } from "react-native";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { Text } from "../components/AppText";
+import { ScreenBackground } from "../components/ScreenBackground";
 import { initializeDatabase } from "../db/database";
 import { ThemeProvider, useAppTheme } from "../theme/ThemeContext";
 
@@ -95,11 +96,14 @@ function AppNavigator() {
     <Drawer
       drawerContent={() => <CustomDrawerContent />}
       backBehavior="history"
+      screenLayout={({ children }) => (
+        <ScreenBackground>{children}</ScreenBackground>
+      )}
       screenOptions={{
         headerShown: false,
         drawerType: "front",
-        drawerStyle: { backgroundColor: colors.background, width: 292 },
-        sceneStyle: { backgroundColor: colors.background },
+        drawerStyle: { backgroundColor: colors.page, width: 292 },
+        sceneStyle: { backgroundColor: colors.page },
         overlayColor: "rgba(20, 18, 35, 0.22)",
         swipeEdgeWidth: 70,
       }}

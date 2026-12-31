@@ -1,12 +1,11 @@
-// Pastel palette users can pick from for each note. First entry matches the DB default.
+// Soft, matching note colours. The first one is the database default.
 export const noteColors = [
-  "#EEE9FF", // lavender (default)
-  "#F5C46B",
-  "#E65747",
-  "#90DCCA",
-  "#774D78",
-  "#FF9808",
-  "#7D8D39",
-  //   "#9FA0FF",
-  "#CB7087",
+  "#EEE9FF", // lavender
+  "#FFC857", // amber
+  "#FF7A6B", // coral
+  "#4FD1B5", // teal
+  "#5AA9FF", // blue
+  "#B57BEE", // violet
+  "#8BCF6A", // green
+  "#FF86B3", // pink
 ];

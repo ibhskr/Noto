@@ -5,7 +5,6 @@ import { useCallback, useState } from "react";
 import { FlatList, Pressable, View } from "react-native";
 import { Text } from "../components/AppText";
 import { GlassCard } from "../components/GlassCard";
-import { useExitOnBack } from "../components/useExitOnBack";
 import { useAppTheme } from "../theme/ThemeContext";
 
 type Row = {
@@ -14,6 +13,7 @@ type Row = {
   completed: number;
   note_id: number;
   note_title: string;
+  note_color: string;
 };
 
 export default function TasksScreen() {
@@ -21,12 +21,11 @@ export default function TasksScreen() {
   const router = useRouter();
   const { colors, palette } = useAppTheme();
   const [tasks, setTasks] = useState<Row[]>([]);
-  useExitOnBack();
 
   const load = useCallback(async () => {
     setTasks(
       await db.getAllAsync<Row>(`
-      SELECT t.*, n.title AS note_title FROM tasks t
+      SELECT t.*, n.title AS note_title, n.color AS note_color FROM tasks t
       JOIN notes n ON n.id = t.note_id ORDER BY t.completed ASC, t.id DESC
     `),
     );
@@ -162,7 +161,7 @@ export default function TasksScreen() {
               })
             }
           >
-            <GlassCard>
+            <GlassCard tint={item.note_color}>
               <View
                 style={{ flexDirection: "row", alignItems: "center", gap: 12 }}
               >

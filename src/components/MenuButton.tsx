@@ -11,9 +11,19 @@ export function MenuButton() {
     <Pressable
       onPress={() => navigation.dispatch(DrawerActions.openDrawer())}
       hitSlop={10}
-      style={{ alignSelf: "flex-start", marginBottom: 14 }}
+      style={({ pressed }) => ({
+        width: 46,
+        height: 46,
+        borderRadius: 23,
+        alignItems: "center",
+        justifyContent: "center",
+        backgroundColor: colors.surface,
+        borderWidth: 1,
+        borderColor: colors.glassEdge,
+        opacity: pressed ? 0.6 : 1,
+      })}
     >
-      <Ionicons name="menu" size={28} color={colors.text} />
+      <Ionicons name="menu" size={24} color={colors.text} />
     </Pressable>
   );
 }

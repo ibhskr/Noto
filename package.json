@@ -1,7 +1,28 @@
 {
   "name": "reactnote",
   "version": "1.0.0",
+  "private": true,
+  "description": "Noto is a minimal, aesthetic note-taking application designed to make capturing ideas and managing everyday tasks simple and enjoyable.",
+  "homepage": "https://github.com/ibhskr/Noto#readme",
+  "bugs": {
+    "url": "https://github.com/ibhskr/Noto/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ibhskr/Noto.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "reset-project": "node ./scripts/reset-project.js",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "expo lint"
+  },
   "dependencies": {
     "@expo/ui": "~58.1.0",
     "@expo/vector-icons": "^15.1.1",
@@ -9,12 +30,15 @@
     "@react-navigation/drawer": "^7.14.5",
     "@react-navigation/native": "^7.5.2",
     "expo": "~58.1.1",
-    "expo-blur": "^58.0.6",
+    "expo-blur": "~58.0.7",
     "expo-constants": "~58.0.16",
     "expo-device": "~58.0.5",
+    "expo-file-system": "~58.0.18",
     "expo-font": "~58.0.12",
     "expo-glass-effect": "~58.0.6",
     "expo-image": "~58.0.19",
+    "expo-image-picker": "~58.0.10",
+    "expo-linear-gradient": "~58.0.4",
     "expo-linking": "~58.0.17",
     "expo-router": "~58.0.34",
     "expo-splash-screen": "~58.0.15",
@@ -37,14 +61,5 @@
   "devDependencies": {
     "@types/react": "~19.3.0",
     "typescript": "~6.0.3"
-  },
-  "scripts": {
-    "start": "expo start",
-    "reset-project": "node ./scripts/reset-project.js",
-    "android": "expo run:android",
-    "ios": "expo run:ios",
-    "web": "expo start --web",
-    "lint": "expo lint"
-  },
-  "private": true
+  }
 }

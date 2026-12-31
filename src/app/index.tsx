@@ -7,6 +7,7 @@ import { Text, TextInput } from "../components/AppText";
 import { GlassCard } from "../components/GlassCard";
 import { MenuButton } from "../components/MenuButton";
 import { useExitOnBack } from "../components/useExitOnBack";
+import { noteColors } from "../theme/noteColors";
 import { useAppTheme } from "../theme/ThemeContext";
 
 type Note = {
@@ -20,7 +21,6 @@ type Note = {
   done_count: number;
 };
 
-const noteColors = ["#EEE9FF", "#E4F4ED", "#FFF0E4", "#E5EFFD", "#FBE8EF"];
 const SPACER_ID = -1;
 
 export default function HomeScreen() {
@@ -83,7 +83,7 @@ export default function HomeScreen() {
         }
         style={{ flex: 1 }}
       >
-        <GlassCard style={{ minHeight: 158 }}>
+        <GlassCard tint={item.color} style={{ minHeight: 172 }}>
           <View
             style={{
               flexDirection: "row",
@@ -103,9 +103,9 @@ export default function HomeScreen() {
                 backgroundColor: item.color,
               }}
             />
-            <Text style={{ color: colors.secondary, fontSize: 10 }}>
+            <Text style={{ color: colors.muted, fontSize: 10 }}>
               {" "}
-              {new Date(item.updated_at).toLocaleDateString("en-US", {
+              {new Date(item.updated_at.replace(" ", "T") + "Z").toLocaleDateString("en-US", {
                 month: "short",
                 day: "numeric",
                 year: "numeric",
@@ -148,7 +148,7 @@ export default function HomeScreen() {
             </View>
           )}
           {!!item.pinned && (
-            <View style={{ position: "absolute", right: 15, top: 15 }}>
+            <View style={{ position: "absolute", right: 15, bottom: 15 }}>
               <Ionicons name="pin" size={15} color={palette.primary} />
             </View>
           )}
@@ -164,11 +164,15 @@ export default function HomeScreen() {
       <View style={styles.header}>
         <View>
           <Text style={[styles.eyebrow, { color: colors.muted }]}>
-            YOUR LITTLE SPACE
+            {new Date()
+              .toLocaleDateString("en-US", {
+                weekday: "long",
+                month: "long",
+                day: "numeric",
+              })
+              .toUpperCase()}
           </Text>
-          <Text style={[styles.heading, { color: colors.text }]}>
-            Good ideas{"\n"}start here.🍀
-          </Text>
+          <Text style={[styles.heading, { color: colors.text }]}>Notes</Text>
         </View>
         <MenuButton />
         {/* <Pressable
@@ -188,7 +192,7 @@ export default function HomeScreen() {
       <View
         style={[
           styles.search,
-          { backgroundColor: colors.surface, borderColor: colors.border },
+          { backgroundColor: colors.surface, borderColor: colors.glassEdge },
         ]}
       >
         <Ionicons
@@ -215,7 +219,7 @@ export default function HomeScreen() {
           Your notes
         </Text>
         <Text style={{ color: colors.muted, fontSize: 12 }}>
-          {filtered.length} notes
+          {filtered.length} {filtered.length === 1 ? "note" : "notes"}
         </Text>
       </View>
       <FlatList
@@ -267,18 +271,18 @@ const styles = StyleSheet.create({
   header: {
     flexDirection: "row",
     justifyContent: "space-between",
-    alignItems: "flex-start",
-    marginBottom: 24,
+    alignItems: "center",
+    marginBottom: 20,
   },
   eyebrow: {
     fontSize: 10,
     letterSpacing: 2,
     fontWeight: "800",
-    marginBottom: 9,
+    marginBottom: 4,
   },
   heading: {
-    fontSize: 34,
-    lineHeight: 39,
+    fontSize: 40,
+    lineHeight: 46,
     fontWeight: "800",
     letterSpacing: -1.2,
   },
@@ -292,11 +296,11 @@ const styles = StyleSheet.create({
   },
   search: {
     borderWidth: 1,
-    borderRadius: 18,
+    borderRadius: 26,
     flexDirection: "row",
     alignItems: "center",
     paddingHorizontal: 15,
-    marginBottom: 27,
+    marginBottom: 22,
   },
   sectionHeader: {
     flexDirection: "row",
@@ -310,10 +314,10 @@ const styles = StyleSheet.create({
   fab: {
     position: "absolute",
     bottom: 28,
-    right: 22,
-    borderRadius: 22,
-    paddingHorizontal: 19,
-    paddingVertical: 13,
+    alignSelf: "center",
+    borderRadius: 30,
+    paddingHorizontal: 28,
+    paddingVertical: 15,
     flexDirection: "row",
     alignItems: "center",
     elevation: 8,

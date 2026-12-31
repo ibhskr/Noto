@@ -5,22 +5,20 @@ import { useCallback, useState } from "react";
 import { FlatList, Pressable, View } from "react-native";
 import { Text } from "../components/AppText";
 import { GlassCard } from "../components/GlassCard";
-import { useExitOnBack } from "../components/useExitOnBack";
 import { useAppTheme } from "../theme/ThemeContext";
 
-type Note = { id: number; title: string; content: string };
+type Note = { id: number; title: string; content: string; color: string };
 
 export default function PinnedScreen() {
   const db = useSQLiteContext();
   const router = useRouter();
   const { colors, palette } = useAppTheme();
   const [notes, setNotes] = useState<Note[]>([]);
-  useExitOnBack();
 
   useFocusEffect(
     useCallback(() => {
       db.getAllAsync<Note>(
-        "SELECT id, title, content FROM notes WHERE pinned = 1 ORDER BY updated_at DESC",
+        "SELECT id, title, content, color FROM notes WHERE pinned = 1 ORDER BY updated_at DESC",
       )
         .then(setNotes)
         .catch(console.warn);
@@ -95,7 +93,16 @@ export default function PinnedScreen() {
               })
             }
           >
-            <GlassCard>
+            <GlassCard tint={item.color}>
+              <View
+                style={{
+                  height: 5,
+                  width: 34,
+                  borderRadius: 9,
+                  marginBottom: 10,
+                  backgroundColor: item.color,
+                }}
+              />
               <View
                 style={{ flexDirection: "row", alignItems: "center", gap: 8 }}
               >

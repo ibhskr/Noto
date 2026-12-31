@@ -181,6 +181,14 @@ export default function NoteEditor() {
       behavior={Platform.OS === "ios" ? "padding" : "height"}
       style={[styles.screen, { backgroundColor: colors.background }]}
     >
+      {/* The whole page takes a hint of the note's colour */}
+      <View
+        pointerEvents="none"
+        style={[
+          StyleSheet.absoluteFill,
+          { backgroundColor: "#000000", opacity: 0.75 },
+        ]}
+      />
       <View style={styles.topbar}>
         <Pressable
           onPress={goBack}
@@ -192,7 +200,7 @@ export default function NoteEditor() {
           <Ionicons name="chevron-back" size={22} color={colors.text} />
         </Pressable>
         <Text style={{ color: colors.muted, fontSize: 12, fontWeight: "700" }}>
-          NOTE · {tasks.length} TASKS
+          NOTE · {tasks.length} {tasks.length === 1 ? "TASK" : "TASKS"}
         </Text>
         <View style={{ flexDirection: "row", gap: 8 }}>
           <Pressable
@@ -417,7 +425,7 @@ const styles = StyleSheet.create({
     height: 42,
     minWidth: 42,
     paddingHorizontal: 10,
-    borderRadius: 15,
+    borderRadius: 21,
     borderWidth: 1,
     alignItems: "center",
     justifyContent: "center",

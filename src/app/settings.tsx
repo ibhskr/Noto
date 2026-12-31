@@ -2,6 +2,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useRouter } from "expo-router";
 import { Pressable, ScrollView, StyleSheet, View } from "react-native";
 import { Text } from "../components/AppText";
+import { BackgroundPicker } from "../components/BackgroundPicker";
 import { GlassCard } from "../components/GlassCard";
 import { backgrounds, fontOptions, useAppTheme } from "../theme/ThemeContext";
 
@@ -202,6 +203,8 @@ export default function SettingsScreen() {
           })}
         </View>
       </GlassCard>
+
+      <BackgroundPicker />
 
       <GlassCard style={{ marginBottom: 17 }}>
         {sectionHeading("Font style", "Applies to every screen in the app.")}
