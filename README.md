@@ -46,6 +46,8 @@ Add screenshots after capturing the application.
     <img src="screenshots/img3.jpeg" width="200" />
     <img src="screenshots/img4.jpeg" width="200" />
     <img src="screenshots/img5.jpeg" width="200" />
+  <img src="screenshots/img6.jpeg" width="200" />
+  <img src="screenshots/img7.jpeg" width="200" />
 </p>
 
 ## 📥 Download
